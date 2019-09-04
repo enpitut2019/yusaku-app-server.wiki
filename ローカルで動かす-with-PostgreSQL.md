@@ -48,7 +48,7 @@ postgres=#
 
 sequelizeは`DATABASE_URL`という環境変数を用いてpostgresqlにアクセスします
 
-`npm run dev`するのと同じシェルで以下のようにして環境変数を設定してください。
+`npm run dev`するのと同じシェルで以下のようにして環境変数を設定してください
 
 `<username>`と`<password>`はそれぞれ自分のに置き換えてください(パスワードはベタ書き)
 
@@ -66,3 +66,12 @@ export DATABASE_URL="postgres://<username>:<password>@localhost:5432/postgres"
 ```
 npm run dev
 ```
+
+## 補足
+### 別のデータベースを使う時の参考
+デフォルトで存在したpostgresというデータベースではなく、新しくデータベースを作ってそれを用いるときは以下を参考...
+
+- http://library.denet.ad.jp/2014/06/postgresql.html
+  - データベースの作成
+- https://www.postgresql.jp/document/9.4/html/manage-ag-templatedbs.html
+  - 元から存在するpostgres、templete0、templete1データベースとは何か

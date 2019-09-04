@@ -1,0 +1,1 @@
+https://github.com/enpitut2019/yusaku-app/wiki/APIエンドポイント一覧

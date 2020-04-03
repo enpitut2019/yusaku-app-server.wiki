@@ -50,5 +50,5 @@
   * Webサイトが似てるーズ
   * 無料で使うにはフリーアカウント作ってAPIキー貰うところもそっくり。
 * https://ipinfodb.com
-  * 無料のAPIとデータベース
+  * APIキーの取得が必要だけど無料のAPI
   * 中身はIP2Location LITE
